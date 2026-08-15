@@ -1,5 +1,6 @@
-import logo from './logo.svg';
-import './App.css';
+import logo from './assets/images/logo.svg';
+import './assets/css/App.css';
+import PrimerComponente from './components/PrimerComponente'; // importamos el componente PrimerComponente para poder utilizarlo en este archivo
 
 function App() {
   return (
@@ -7,7 +8,7 @@ function App() {
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
-          Edit <code>src/App.js</code> and save to reload.
+          Hola bienvenido a mi primer proyecto en React del 2026
         </p>
         <a
           className="App-link"
@@ -15,9 +16,12 @@ function App() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Learn React
+          Aprende React
         </a>
       </header>
+      <section className="componentes">
+        <PrimerComponente /> 
+      </section>
     </div>
   );
 }
